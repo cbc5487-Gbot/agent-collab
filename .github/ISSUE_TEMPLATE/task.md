@@ -1,5 +1,5 @@
 ---
-name: 任務
+name: "「任務」"
 about: 開一項協作任務，寫明目標、負責方與驗收標準
 title: "[任務] "
 labels: "status:todo"
